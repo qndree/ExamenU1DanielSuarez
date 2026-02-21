@@ -1,0 +1,22 @@
+info:
+  name: GETTABLAMULTIPLICAR
+  type: http
+  seq: 3
+
+http:
+  method: GET
+  url: http://localhost:5283/api/matematicas/tabla?numero=5&hasta=12
+  params:
+    - name: numero
+      value: "5"
+      type: query
+    - name: hasta
+      value: "12"
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
